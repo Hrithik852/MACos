@@ -9,12 +9,15 @@ body,#root {
     width: 100%;
     background-color: #000000;
     color:white;
+    overflow: hidden;
 }
 
 main{
+    position: relative;
     height: 100%;
     width: 100%;
     background-image: url('/bg.jpg');
     background-position: center;
     background-size: cover;
-} 
+    overflow: hidden;
+}

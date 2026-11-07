@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "image": "",
+    "title": "MACos",
+    "description": "A macOS-inspired portfolio desktop built with React and Vite.",
+    "tags": ["React", "Vite", "Sass"],
+    "repoLink": "https://github.com/Hrithik852/MACos"
+  },
+  {
+    "id": 2,
+    "image": "",
+    "title": "Portfolio",
+    "description": "Selected projects and experiments.",
+    "tags": ["JavaScript", "Web"],
+    "repoLink": "https://github.com/Hrithik852"
+  }
+]

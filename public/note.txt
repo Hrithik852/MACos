@@ -1,0 +1,3 @@
+const welcome = "Welcome to MACos"
+
+This desktop is yours. Explore the dock, open each window, and make it your own.

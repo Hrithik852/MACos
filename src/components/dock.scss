@@ -1,24 +1,32 @@
 .dock{
     display: flex;
     position: absolute;
-    bottom:1rem;
+    bottom: 1.15rem;
     left: 50%;
     translate: -50% 0;
-    background-color: rgba($color: rgb(63, 63, 63), $alpha: .400);
-    border-radius: .75rem;
-    padding-inline: 1rem;
-    padding-block: .75rem;
-    backdrop-filter: blur(5px);
-    gap:.75rem;
+    background: rgba(31, 31, 35, .58);
+    border: 1px solid rgba(255,255,255,.2);
+    box-shadow: 0 16px 40px rgba(0,0,0,.35), inset 0 1px rgba(255,255,255,.16);
+    border-radius: 1.2rem;
+    padding: .55rem .7rem;
+    backdrop-filter: blur(22px) saturate(1.4);
+    gap: .55rem;
+    z-index: 100;
     .icon{
-        padding: .65rem;
-        border-radius: 0.30rem;
+        border: 0;
+        padding: .58rem;
+        border-radius: .78rem;
         display: flex;
         justify-content: center;
         align-items: center;
-        width:3.75rem;
+        position: relative;
+        width: 3.65rem;
         aspect-ratio: 1/1;
-        transition: all .5s cubic-bezier(0.19, 1, 0.22, 1);
+        cursor: pointer;
+        box-shadow: inset 0 1px rgba(255,255,255,.3), 0 3px 7px rgba(0,0,0,.2);
+        transition: transform .35s cubic-bezier(.19,1,.22,1), filter .2s ease;
+        &:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+        img { width: 100%; height: 100%; object-fit: contain; }
     }
     .github,.cli{
         background-color: black;
@@ -40,7 +48,8 @@
 
     }
     .icon:hover{
-        transform: scale(1.25) translateY(-20%);
+        transform: scale(1.28) translateY(-24%);
+        filter: brightness(1.08);
     }
     .icon:hover + .icon,.icon:has(+.icon:hover){
         transform: scale(1.1) translateY(-10%);
@@ -49,4 +58,17 @@
         transform: scale(1.05) translateY(-5%);
 
     }
+    .running-dot {
+        position: absolute;
+        width: 4px;
+        height: 4px;
+        border-radius: 50%;
+        background: #fff;
+        bottom: -7px;
+    }
+}
+
+@media (max-width: 700px) {
+    .dock { max-width: calc(100vw - 1rem); overflow-x: auto; gap: .3rem; padding-inline: .5rem; }
+    .dock .icon { width: 3rem; }
 }
